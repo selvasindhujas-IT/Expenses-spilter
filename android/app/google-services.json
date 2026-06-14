@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "969917134791",
+    "project_id": "expensesplitter-7cb2a",
+    "storage_bucket": "expensesplitter-7cb2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969917134791:android:da8281acf7c0b9ba944be2",
+        "android_client_info": {
+          "package_name": "com.example.es_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "969917134791-vgv9hhjcesjqb8j53jc955nr9693hjnl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXyMpwRAf9LAUduJWkxwStrHjIYpvQh-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "969917134791-vgv9hhjcesjqb8j53jc955nr9693hjnl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
